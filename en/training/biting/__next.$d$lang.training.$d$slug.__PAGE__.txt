@@ -2,10 +2,10 @@
 4:"/dogworld-preview/_next/static/chunks/3qfy96eoyh-ek.js"
 5:I[39756,["$4"],"default"]
 6:I[37457,["$4"],"default"]
-d:"/dogworld-preview/_next/static/chunks/2pi54f6cl-y4l.js"
+d:"/dogworld-preview/_next/static/chunks/3yrhdkh2ln-03.js"
 e:"/dogworld-preview/_next/static/chunks/1o8xsh35d6hn4.js"
-f:"/dogworld-preview/_next/static/chunks/3nbj482--elrw.js"
-10:"/dogworld-preview/_next/static/chunks/0hvvau61iw6od.js"
+f:"/dogworld-preview/_next/static/chunks/0tcqd4cdtpezh.js"
+10:"/dogworld-preview/_next/static/chunks/01olovcdxlmx8.js"
 11:I[22016,["$d","$e","$f","$10"],""]
 12:I[5014,["$d","$e","$f","$10"],"default"]
 1d:"ViewportBoundary"
@@ -21,7 +21,7 @@ c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$",
 a:[["children",{"s":{"n":"slug","t":"d","k":"biting","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
 2:[["children",{"s":"training","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
 1:[["children",{"s":{"n":"lang","t":"d","k":"en","s":[]},"h":48,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0E0C0A"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Dogworld: AI dog-care companion for the Gulf"}],["$","meta","1",{"name":"description","content":"Symptom checker, heat-safe walk times, nutrition and training for dog owners in Qatar."}],["$","link","2",{"rel":"manifest","href":"/dogworld-preview/manifest.webmanifest"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","meta","4",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","5",{"name":"apple-mobile-web-app-title","content":"Dogworld"}],["$","meta","6",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","7",{"rel":"icon","href":"/dogworld-preview/app-icons/icon-192.png"}],["$","link","8",{"rel":"apple-touch-icon","href":"/dogworld-preview/app-icons/apple-touch-icon.png"}],["$","$L22","9",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@23","v":null,"s":"$9"}},"a":"$@24","u":"$@25","b":"JIZzXovgsOjOY3Y3MDhc1"}
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#FBF7F0"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Dogworld: AI dog-care companion for the Gulf"}],["$","meta","1",{"name":"description","content":"Symptom checker, heat-safe walk times, nutrition and training for dog owners in Qatar."}],["$","link","2",{"rel":"manifest","href":"/dogworld-preview/manifest.webmanifest"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","meta","4",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","5",{"name":"apple-mobile-web-app-title","content":"Dogworld"}],["$","meta","6",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","7",{"rel":"icon","href":"/dogworld-preview/app-icons/icon-192.png"}],["$","link","8",{"rel":"apple-touch-icon","href":"/dogworld-preview/app-icons/apple-touch-icon.png"}],["$","$L22","9",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@23","v":null,"s":"$9"}},"a":"$@24","u":"$@25","b":"eIn_hb4jvfLSECAuYDZ9u"}
 26:I[22119,["$d","$e","$f","$10"],"ContentSource"]
 27:I[90362,["$d","$e","$f","$10"],"TrackGuide"]
 28:I[75917,["$d","$e","$f","$10"],"SaveDogPrompt"]
@@ -33,7 +33,7 @@ a:[["children",{"s":{"n":"slug","t":"d","k":"biting","s":[]},"h":96,"d":{"r":["$
 17:["$","$L26",null,{"meta":{"version":"training-v1","reviewer":{"en":"Pending vet/trainer review","ar":"بانتظار مراجعة طبيب بيطري/مدرّب"},"date":"2026-11-21","reviewed":false}}]
 18:["$","$L27",null,{"slug":"biting"}]
 19:["$","$L28",null,{}]
-1a:["$","script","script-0",{"src":"/dogworld-preview/_next/static/chunks/0hvvau61iw6od.js","async":true}]
+1a:["$","script","script-0",{"src":"/dogworld-preview/_next/static/chunks/01olovcdxlmx8.js","async":true}]
 1b:["$","$L29",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@2a"}]}]
 25:true
 9:300
