@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://api.open-meteo.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"/><meta name="referrer" content="strict-origin-when-cross-origin"/><script>if(window.top!==window.self){window.top.location.replace(window.location.href)}</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dogworld</title>
+    <meta name="robots" content="noindex, follow" />
+    <link rel="canonical" href="https://dalbahyazin-creator.github.io/dogworld-preview/en/" />
+    <link rel="alternate" hreflang="en" href="https://dalbahyazin-creator.github.io/dogworld-preview/en/" />
+    <link rel="alternate" hreflang="ar" href="https://dalbahyazin-creator.github.io/dogworld-preview/ar/" />
+    <link rel="alternate" hreflang="x-default" href="https://dalbahyazin-creator.github.io/dogworld-preview/en/" />
+    <script>
+      // "/" → saved language (set by the in-app switch), then browser language, then English.
+      (function () {
+        var m = document.cookie.match(/(?:^|;\s*)NEXT_LOCALE=(en|ar)(?:;|$)/);
+        var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
+        var lang = m ? m[1] : String(langs[0]).toLowerCase().indexOf("ar") === 0 ? "ar" : "en";
+        location.replace("/dogworld-preview/" + lang + "/" + location.search + location.hash);
+      })();
+    </script>
+    <noscript><meta http-equiv="refresh" content="0; url=/dogworld-preview/en/" /></noscript>
+  </head>
+  <body>
+    <p><a href="/dogworld-preview/en/">Dogworld (English)</a> · <a href="/dogworld-preview/ar/" lang="ar" dir="rtl">Dogworld (العربية)</a></p>
+  </body>
+</html>

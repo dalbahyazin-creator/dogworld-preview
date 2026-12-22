@@ -1,0 +1,31 @@
+3:"$Sreact.fragment"
+4:"/dogworld-preview/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/dogworld-preview/_next/static/chunks/2pi54f6cl-y4l.js"
+c:"/dogworld-preview/_next/static/chunks/1o8xsh35d6hn4.js"
+d:"/dogworld-preview/_next/static/chunks/3nbj482--elrw.js"
+e:"/dogworld-preview/_next/static/chunks/3t8_s113xn_so.js"
+f:I[22119,["$b","$c","$d","$e"],"PageHeader"]
+10:I[97367,["$4"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$4"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$4"],"$16"]
+18:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"mx-auto max-w-2xl space-y-4","children":[["$","$Lf",null,{"title":"إشعار الخصوصية","subtitle":"الخصوصية: تبقى بيانات كلبك على هذا الجهاز ما لم تختر حفظها. لا نبيع بياناتك ولا نستخدم المعلومات الصحية للإعلانات، ويمكنك حذفها في أي وقت."}],["$","p",null,{"className":"rounded-xl border border-amber-300 bg-amber-50 px-3 py-2 text-sm text-amber-950","children":"مسودة بانتظار المراجعة القانونية قبل الإطلاق."}],[["$","section","ما نحفظه",{"className":"rounded-2xl border border-border bg-card p-4","children":[["$","h2",null,{"className":"mb-1 font-semibold","children":"ما نحفظه"}],["$","p",null,{"className":"text-sm leading-relaxed","children":"بيانات كلبك وإجابات الفحص الصحي ونتائجه. بدون حساب تبقى على جهازك فقط (لمدة 30 يوماً من آخر زيارة)."}]]}],["$","section","الحفظ في حساب",{"className":"rounded-2xl border border-border bg-card p-4","children":[["$","h2",null,{"className":"mb-1 font-semibold","children":"الحفظ في حساب"}],["$","p",null,{"className":"text-sm leading-relaxed","children":"فقط إذا اخترت ذلك وبعد موافقتك. نسجّل موافقتك وتاريخها ولغتها."}]]}],["$","section","ما لا نفعله",{"className":"rounded-2xl border border-border bg-card p-4","children":[["$","h2",null,{"className":"mb-1 font-semibold","children":"ما لا نفعله"}],["$","p",null,{"className":"text-sm leading-relaxed","children":"لا نبيع بياناتك، ولا نستخدم المعلومات الصحية للإعلانات أو نرسلها إلى أدوات التحليل."}]]}],["$","section","الذكاء الاصطناعي والطقس",{"className":"rounded-2xl border border-border bg-card p-4","children":[["$","h2",null,{"className":"mb-1 font-semibold","children":"الذكاء الاصطناعي والطقس"}],["$","p",null,{"className":"text-sm leading-relaxed","children":"قد تُرسل إجاباتك إلى مزوّد الذكاء الاصطناعي لإعداد الإرشادات، ومدينتك أو موقعك المختار إلى مزوّد الطقس."}]]}],["$","section","خياراتك",{"className":"rounded-2xl border border-border bg-card p-4","children":[["$","h2",null,{"className":"mb-1 font-semibold","children":"خياراتك"}],["$","p",null,{"className":"text-sm leading-relaxed","children":"امسح البيانات من هذا الجهاز أو احذف بيانات حسابك المحفوظة في أي وقت من صفحة «كلبي». تتم معالجة البيانات وفق القانون القطري رقم 13 لسنة 2016 بشأن حماية البيانات الشخصية."}]]}]]]}],[["$","script","script-0",{"src":"/dogworld-preview/_next/static/chunks/3t8_s113xn_so.js","async":true}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$9"}}]]
+2:[["children",{"s":"privacy","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"ar","s":[]},"h":48,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0E0C0A"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"إشعار الخصوصية · Dogworld"}],["$","meta","1",{"name":"description","content":"فاحص الأعراض، وأوقات المشي الآمنة من الحر، والتغذية والتدريب لأصحاب الكلاب في قطر."}],["$","link","2",{"rel":"manifest","href":"/dogworld-preview/manifest.webmanifest"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","meta","4",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","5",{"name":"apple-mobile-web-app-title","content":"Dogworld"}],["$","meta","6",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","7",{"rel":"icon","href":"/dogworld-preview/app-icons/icon-192.png"}],["$","link","8",{"rel":"apple-touch-icon","href":"/dogworld-preview/app-icons/apple-touch-icon.png"}],["$","$L18","9",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$9"}},"a":"$@1a","u":"$@1b","b":"JIZzXovgsOjOY3Y3MDhc1"}
+12:null
+1b:true
+9:300
+9:C
+1a:0
+7:"$undefined"
+19:"$undefined"
+13:"$undefined"

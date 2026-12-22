@@ -1,0 +1,35 @@
+3:"$Sreact.fragment"
+4:"/dogworld-preview/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/dogworld-preview/_next/static/chunks/2pi54f6cl-y4l.js"
+c:"/dogworld-preview/_next/static/chunks/1o8xsh35d6hn4.js"
+d:"/dogworld-preview/_next/static/chunks/3nbj482--elrw.js"
+e:"/dogworld-preview/_next/static/chunks/3duusnniag_qy.js"
+f:I[22119,["$b","$c","$d","$e"],"PageHeader"]
+10:"EmergencyVetList"
+11:I[3339,["$b","$c","$d","$e"],"$10"]
+12:I[3339,["$b","$c","$d","$e"],"FirstAidList"]
+13:I[22119,["$b","$c","$d","$e"],"Disclaimer"]
+14:I[97367,["$4"],"OutletBoundary"]
+15:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$4"],"$18"]
+1a:"MetadataBoundary"
+1b:I[97367,["$4"],"$1a"]
+1c:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","div",null,{"className":"space-y-5","children":[["$","$Lf",null,{"title":"مساعدة طارئة","subtitle":"إذا كنت تعتقد أنها حالة طارئة، فلا تنتظر."}],["$","div",null,{"className":"grid gap-4 lg:grid-cols-5","children":[["$","div",null,{"className":"lg:col-span-3","children":["$","$L11",null,{}]}],["$","div",null,{"className":"space-y-4 lg:col-span-2","children":[["$","$L12",null,{}],["$","$L13",null,{"text":"يقدّم Dogworld إرشادات عامة وليس تشخيصاً، ولا يستطيع فحص كلبك. إذا كنت قلقاً أو ساءت حالة كلبك، تواصل مع طبيب بيطري فوراً."}]]}]]}]]}],[["$","script","script-0",{"src":"/dogworld-preview/_next/static/chunks/3duusnniag_qy.js","async":true}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":"$@17","v":null,"s":"$9"}}]]
+2:[["children",{"s":"emergency","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"ar","s":[]},"h":48,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0E0C0A"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Dogworld: رفيقك الذكي لرعاية الكلاب في الخليج"}],["$","meta","1",{"name":"description","content":"فاحص الأعراض، وأوقات المشي الآمنة من الحر، والتغذية والتدريب لأصحاب الكلاب في قطر."}],["$","link","2",{"rel":"manifest","href":"/dogworld-preview/manifest.webmanifest"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","meta","4",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","5",{"name":"apple-mobile-web-app-title","content":"Dogworld"}],["$","meta","6",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","7",{"rel":"icon","href":"/dogworld-preview/app-icons/icon-192.png"}],["$","link","8",{"rel":"apple-touch-icon","href":"/dogworld-preview/app-icons/apple-touch-icon.png"}],["$","$L1c","9",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1d","v":null,"s":"$9"}},"a":"$@1e","u":"$@1f","b":"JIZzXovgsOjOY3Y3MDhc1"}
+16:null
+1f:true
+9:300
+9:C
+1e:0
+7:"$undefined"
+1d:"$undefined"
+17:"$undefined"

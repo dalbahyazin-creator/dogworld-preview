@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://api.open-meteo.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"/><meta name="referrer" content="strict-origin-when-cross-origin"/><script>if(window.top!==window.self){window.top.location.replace(window.location.href)}</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Page not found · Dogworld</title>
+    <link rel="icon" href="/dogworld-preview/app-icons/icon-192.png" />
+    <script>
+      // GitHub Pages serves this file for any missing path. Send known pages to their canonical URL:
+      //   /en/health → /en/health/,  /health → /<lang>/health/,  /en/health.html or /en/health/index.html → /en/health/
+      // Paths are relative to BASE (empty on a custom domain, the repo name on a project site).
+      (function () {
+        var ROUTES = ["","ask","emergency","health","my-dog","nutrition","privacy","training","training/alone-time","training/biting","training/crate-training","training/house-training","training/leave-it","training/loose-leash","training/recall","training/sit","walk"];
+        var BASE = "/dogworld-preview";
+        var full = location.pathname;
+        if (BASE && full !== BASE && full.indexOf(BASE + "/") !== 0) return;
+        var path = full.slice(BASE.length) || "/";
+        var m = path.match(/^\/(en|ar)(?:\/(.*))?$/);
+        var lang, rest;
+        if (m) {
+          lang = m[1];
+          rest = m[2] || "";
+        } else {
+          var c = document.cookie.match(/(?:^|;\s*)NEXT_LOCALE=(en|ar)(?:;|$)/);
+          var b = String((navigator.languages && navigator.languages[0]) || navigator.language || "").toLowerCase();
+          lang = c ? c[1] : b.indexOf("ar") === 0 ? "ar" : "en";
+          rest = path.slice(1);
+        }
+        rest = rest.replace(/(^|\/)index\.html$/, "").replace(/\.html$/, "").replace(/\/+$/, "");
+        if (ROUTES.indexOf(rest) === -1) return;
+        var target = BASE + "/" + lang + "/" + (rest ? rest + "/" : "");
+        if (target !== full) location.replace(target + location.search + location.hash);
+      })();
+    </script>
+    <style>
+      body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif; background: #fbf8f2; color: #1d2a2e; }
+      main { max-width: 34rem; margin: 0 auto; padding: 3rem 1.25rem; }
+      .card { background: #fff; border: 1px solid #e8e2d6; border-radius: 1.25rem; padding: 1.5rem; margin-bottom: 1rem; }
+      h1 { font-size: 1.4rem; margin: 0 0 .5rem; }
+      p { margin: 0 0 1rem; line-height: 1.6; }
+      a.btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1rem; border-radius: .75rem; background: #0f5e63; color: #fff; text-decoration: none; font-weight: 600; margin-inline-end: .5rem; margin-bottom: .5rem; }
+      a.alt { background: #fff; color: #0f5e63; border: 1px solid #0f5e63; }
+      .emergency { background: #fef2f2; border-color: #fecaca; color: #7f1d1d; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="card">
+        <h1>Page not found</h1>
+        <p>We couldn't find that page. It may have moved.</p>
+        <a class="btn" href="/dogworld-preview/en/">Go to Dogworld</a><a class="btn alt" href="/dogworld-preview/en/health/">Health check</a>
+      </div>
+      <div class="card" lang="ar" dir="rtl">
+        <h1>الصفحة غير موجودة</h1>
+        <p>لم نتمكن من العثور على هذه الصفحة. ربما تم نقلها.</p>
+        <a class="btn" href="/dogworld-preview/ar/">انتقل إلى Dogworld</a><a class="btn alt" href="/dogworld-preview/ar/health/">فحص صحي</a>
+      </div>
+      <div class="card emergency">
+        <p><strong>Emergency?</strong> Contact your nearest 24-hour vet now.</p>
+        <p lang="ar" dir="rtl"><strong>حالة طارئة؟</strong> تواصل مع أقرب عيادة بيطرية تعمل 24 ساعة الآن.</p>
+      </div>
+    </main>
+  </body>
+</html>
